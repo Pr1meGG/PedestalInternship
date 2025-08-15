@@ -1,0 +1,12 @@
+[
+  { "id": "P001", "name": "Apple iPhone 14", "quantity": 15, "price": 79999.00, "category": "Electronics" },
+  { "id": "P002", "name": "Samsung Galaxy S23", "quantity": 8, "price": 74999.00, "category": "Electronics" },
+  { "id": "P003", "name": "HP Pavilion Laptop", "quantity": 12, "price": 65999.00, "category": "Computers" },
+  { "id": "P004", "name": "Sony WH-1000XM5 Headphones", "quantity": 5, "price": 29990.00, "category": "Audio" },
+  { "id": "P005", "name": "Logitech MX Master 3S Mouse", "quantity": 20, "price": 7990.00, "category": "Accessories" },
+  { "id": "P006", "name": "Dell 24-inch Monitor", "quantity": 7, "price": 15990.00, "category": "Computers" },
+  { "id": "P007", "name": "Canon EOS 1500D DSLR Camera", "quantity": 9, "price": 38999.00, "category": "Cameras" },
+  { "id": "P008", "name": "Mi Power Bank 20000mAh", "quantity": 25, "price": 2499.00, "category": "Accessories" },
+  { "id": "P009", "name": "Philips LED Desk Lamp", "quantity": 18, "price": 1999.00, "category": "Home" },
+  { "id": "P010", "name": "ASUS ROG Strix Gaming Laptop", "quantity": 6, "price": 142999.00, "category": "Computers" }
+]

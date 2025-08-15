@@ -1,0 +1,11 @@
+id,name,quantity,price,category,value
+P001,Apple iPhone 14,15,79999.00,Electronics,1199985.00
+P002,Samsung Galaxy S23,8,74999.00,Electronics,599992.00
+P003,HP Pavilion Laptop,12,65999.00,Computers,791988.00
+P004,Sony WH-1000XM5 Headphones,5,29990.00,Audio,149950.00
+P005,Logitech MX Master 3S Mouse,20,7990.00,Accessories,159800.00
+P006,Dell 24-inch Monitor,7,15990.00,Computers,111930.00
+P007,Canon EOS 1500D DSLR Camera,9,38999.00,Cameras,350991.00
+P008,Mi Power Bank 20000mAh,25,2499.00,Accessories,62475.00
+P009,Philips LED Desk Lamp,18,1999.00,Home,35982.00
+P010,ASUS ROG Strix Gaming Laptop,6,142999.00,Computers,857994.00

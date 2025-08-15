@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Amit Sharma",
+    "phone": "+919876543210",
+    "email": "amit.sharma@example.com",
+    "address": "23, MG Road, Bengaluru, Karnataka"
+  },
+  {
+    "name": "Priya Nair",
+    "phone": "+919812345678",
+    "email": "priya.nair@example.com",
+    "address": "45, Marine Drive, Kochi, Kerala"
+  },
+  {
+    "name": "Ravi Kumar",
+    "phone": "+919900112233",
+    "email": "ravi.kumar@example.com",
+    "address": "12, Connaught Place, New Delhi"
+  },
+  {
+    "name": "Sunita Joshi",
+    "phone": "+919845678901",
+    "email": "sunita.joshi@example.com",
+    "address": "78, FC Road, Pune, Maharashtra"
+  },
+  {
+    "name": "Arjun Singh",
+    "phone": "+919876120987",
+    "email": "arjun.singh@example.com",
+    "address": "15, Park Street, Kolkata, West Bengal"
+  },
+  {
+    "name": "Neha Gupta",
+    "phone": "+919830456789",
+    "email": "neha.gupta@example.com",
+    "address": "55, Ashok Vihar, Delhi"
+  },
+  {
+    "name": "Vikram Desai",
+    "phone": "+919712345098",
+    "email": "vikram.desai@example.com",
+    "address": "19, Law Garden, Ahmedabad, Gujarat"
+  },
+  {
+    "name": "Meera Iyer",
+    "phone": "+919845320987",
+    "email": "meera.iyer@example.com",
+    "address": "88, T Nagar, Chennai, Tamil Nadu"
+  },
+  {
+    "name": "Rahul Verma",
+    "phone": "+919876504321",
+    "email": "rahul.verma@example.com",
+    "address": "102, Civil Lines, Jaipur, Rajasthan"
+  },
+  {
+    "name": "Shreya Banerjee",
+    "phone": "+919830987654",
+    "email": "shreya.banerjee@example.com",
+    "address": "67, Ballygunge, Kolkata, West Bengal"
+  }
+]
