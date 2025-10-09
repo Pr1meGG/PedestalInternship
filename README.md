@@ -4,7 +4,7 @@ This repository contains three independent Python command-line projects designed
 
 ---
 
-## **Task 1 – Command-Line Contact Book**
+## **Project 1 – Command-Line Contact Book**
 
 **Description:**  
 A simple CLI-based contact book that allows adding, viewing, searching, editing, and deleting contacts. Data is stored in JSON for persistence.  
@@ -21,7 +21,7 @@ A simple CLI-based contact book that allows adding, viewing, searching, editing,
 
 ---
 
-## **Task 2 – API Data Fetching & Processing**
+## **Project 2 – API Data Fetching & Processing**
 
 **Description:**  
 Fetches and processes public API data (REST Countries API) to display summaries and rankings.  
@@ -36,7 +36,7 @@ Fetches and processes public API data (REST Countries API) to display summaries 
 
 ---
 
-## **Task 3 – Mini Inventory Management System**
+## **Project 3 – Mini Inventory Management System**
 
 **Description:**  
 A CLI inventory manager using OOP principles, with CSV/JSON persistence and stock logs.  
@@ -66,3 +66,4 @@ Run any task with:
 ```bash
 python main.py
 ```
+
